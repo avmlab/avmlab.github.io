@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-14'
 papers:
   2HpXCQ0AAAAJ:0EnyYjriUFMC:
-    citations: 27
+    citations: 29
     title: Coding schemes in neural networks learning classification tasks
     year: '2025'
   2HpXCQ0AAAAJ:3fE2CSJIrl8C:
@@ -10,15 +10,15 @@ papers:
     title: Simulation and theory of large-scale cortical networks
     year: '2022'
   2HpXCQ0AAAAJ:5nxA0vEk-isC:
-    citations: 25
+    citations: 27
     title: Connectivity structure and dynamics of nonlinear recurrent neural networks
     year: '2025'
   2HpXCQ0AAAAJ:8k81kl-MbHgC:
-    citations: 28
+    citations: 29
     title: Fixed point geometry in chaotic neural networks
     year: '2025'
   2HpXCQ0AAAAJ:KlAtU1dfN6UC:
-    citations: 5
+    citations: 6
     title: Flat channels to infinity in neural loss landscapes
     year: '2026'
   2HpXCQ0AAAAJ:LkGwnXOMwfcC:
@@ -54,11 +54,11 @@ papers:
     title: Linking network-and neuron-level correlations by renormalized field theory
     year: '2024'
   2HpXCQ0AAAAJ:roLk4NBRz8UC:
-    citations: 29
+    citations: 30
     title: Multi-scale spiking network model of human cerebral cortex
     year: '2024'
   2HpXCQ0AAAAJ:u5HHmVD_uO8C:
-    citations: 27
+    citations: 28
     title: Self-Consistent Correlations of Randomly Coupled Rotators in the Asynchronous State
     year: '2018'
   2HpXCQ0AAAAJ:ufrVoPGSRksC:
