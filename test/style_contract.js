@@ -66,6 +66,11 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
 }
 
 for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
+  // The lab keeps one reviewed CookieConsent v3 compatibility override.
+  if (forbiddenPath === "_includes" && exists(forbiddenPath)) {
+    const includes = fs.readdirSync(forbiddenPath, { recursive: true });
+    if (includes.every((file) => ["plugins", path.join("plugins", "al_cookie_scripts.liquid")].includes(file))) continue;
+  }
   if (exists(forbiddenPath)) {
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }

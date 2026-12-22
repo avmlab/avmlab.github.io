@@ -1,0 +1,17 @@
+---
+version: 1
+overrides:
+  _includes/plugins/al_cookie_scripts.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/plugins/al_cookie_scripts.liquid
+    upstream_sha256: 20281d809141861b5d70c71df2be34f0023f95c96a06db388fa8ff9a0b6cbe4f
+    local_sha256: 1c714933c8cd857335b600a84881d619d8795c3c857e591f3ee70575988dfee2
+    acknowledged_at: "2026-12-22"
+  assets/css/main.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: assets/css/main.scss
+    upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
+    local_sha256: 7908c13800ae6b6e62b95261f97daaf827de60395843cb75597ef5cff66cf984
+    acknowledged_at: "2026-12-22"

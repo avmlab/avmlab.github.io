@@ -1,0 +1,6 @@
+{% comment %}
+  al_cookie 1.0.1 expects a category map, but CookieConsent 3 passes a cookie object.
+  Read the current choice on returning visits as well as when preferences change.
+{% endcomment %}
+{% capture scripts %}{% al_cookie_scripts %}{% endcapture %}
+{{ scripts | replace: 'onFirstConsent:', 'onConsent:' | replace: 'categories.analytics', "CookieConsent.acceptedCategory('analytics')" }}
